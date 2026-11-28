@@ -1,5 +1,5 @@
-const CACHE='hola-lola-online-v4';
-const FILES=["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./audio/pack-00.js?v=sharvard-male1", "./audio/pack-01.js?v=sharvard-male1", "./audio/pack-02.js?v=sharvard-male1", "./audio/pack-03.js?v=sharvard-male1", "./audio/pack-04.js?v=sharvard-male1", "./audio/pack-05.js?v=sharvard-male1", "./audio/pack-06.js?v=sharvard-male1", "./audio/pack-07.js?v=sharvard-male1", "./audio/pack-08.js?v=sharvard-male1", "./audio/pack-09.js?v=sharvard-male1", "./audio/pack-10.js?v=sharvard-male1", "./audio/pack-11.js?v=sharvard-male1", "./audio/pack-12.js?v=sharvard-male1"];
+const CACHE='hola-lola-online-v5';
+const FILES=["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./audio/pack-00.js?v=davefx-low1", "./audio/pack-01.js?v=davefx-low1", "./audio/pack-02.js?v=davefx-low1", "./audio/pack-03.js?v=davefx-low1", "./audio/pack-04.js?v=davefx-low1", "./audio/pack-05.js?v=davefx-low1", "./audio/pack-06.js?v=davefx-low1", "./audio/pack-07.js?v=davefx-low1", "./audio/pack-08.js?v=davefx-low1", "./audio/pack-09.js?v=davefx-low1", "./audio/pack-10.js?v=davefx-low1", "./audio/pack-11.js?v=davefx-low1", "./audio/pack-12.js?v=davefx-low1"];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting()));
 });
