@@ -1,5 +1,5 @@
-const CACHE='hola-lola-online-v2';
-const FILES=["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./audio/pack-00.js", "./audio/pack-01.js", "./audio/pack-02.js", "./audio/pack-03.js", "./audio/pack-04.js", "./audio/pack-05.js", "./audio/pack-06.js", "./audio/pack-07.js", "./audio/pack-08.js", "./audio/pack-09.js", "./audio/pack-10.js", "./audio/pack-11.js", "./audio/pack-12.js"];
+const CACHE='hola-lola-online-v3';
+const FILES=["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./audio/pack-00.js?v=sharvard1", "./audio/pack-01.js?v=sharvard1", "./audio/pack-02.js?v=sharvard1", "./audio/pack-03.js?v=sharvard1", "./audio/pack-04.js?v=sharvard1", "./audio/pack-05.js?v=sharvard1", "./audio/pack-06.js?v=sharvard1", "./audio/pack-07.js?v=sharvard1", "./audio/pack-08.js?v=sharvard1", "./audio/pack-09.js?v=sharvard1", "./audio/pack-10.js?v=sharvard1", "./audio/pack-11.js?v=sharvard1", "./audio/pack-12.js?v=sharvard1"];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting()));
 });
